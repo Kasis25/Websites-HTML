@@ -1,0 +1,1522 @@
+ body {
+     font-family: 'Jost', sans-serif;
+     color: #333;
+     font-style: normal;
+     font-weight: 400;
+     margin: 0;
+ }
+
+ /* header  */
+
+ .header-main {
+     display: block;
+     background-color: #353535;
+ }
+
+ .header-main .header-top {
+     display: block;
+     background-color: #ffffff;
+
+ }
+
+ .header-main .header-top .row {
+     display: flex;
+ }
+
+ .header-main .header-top .row .headerleft {
+     width: 30%;
+ }
+
+ .header-main .header-top .row .headerleft .img {
+     width: 100%;
+     padding: 15px 0px;
+ }
+
+ .header-main .header-top .row .headerright {
+     width: 70%;
+     display: block;
+     padding: 22px 0px;
+     margin-left: 0;
+     text-align: right;
+ }
+
+ .header-main .header-top .row .headerright .abc {
+     position: relative;
+ }
+
+ .header-main .header-top .row .headerright .abc input {
+     outline: none;
+     background-color: #ececec;
+     border: none;
+
+ }
+
+ .header-main .header-top .row .headerright .abc i {
+     padding: 15px 0px;
+     position: absolute;
+     right: 19px;
+     bottom: -12px;
+ }
+
+ .header-main .header-top .row .headerright span:hover i {
+     color: #9f2348;
+ }
+
+ .fa-regular.fa-user {
+     font-weight: 600;
+     padding-left: 5px;
+ }
+
+
+ .header-main .maininner {
+     display: block;
+ }
+
+ .header-main .maininner ul {
+     display: flex;
+     margin: 0;
+     padding: 0;
+ }
+
+ .header-main .maininner ul li {
+     display: block;
+     padding: 15px;
+ }
+
+ .header-main .maininner ul li a {
+     color: white;
+ }
+
+ .header-main .maininner ul li:hover a {
+     color: #9f2348;
+ }
+
+ .header-main .maininner ul li a i {
+     color: white;
+     font-size: 12px;
+ }
+
+ .header-main .maininner ul li:hover i {
+     color: #9f2348;
+ }
+ .header-main .maininner ul li i {
+    color: #fff;
+ }
+
+
+
+
+
+ /* banner  */
+
+ .banner-main {
+     display: block;
+ }
+
+ .banner-main .banner-iteam {
+     display: block;
+
+ }
+
+ .banner-main .banner-iteam .banner-iteaminner {
+     display: block;
+     position: relative;
+ }
+
+ .banner-main .banner-iteam img {
+     width: 100%;
+     position: relative;
+ }
+
+ .banner-main .banner-iteam .bannertext {
+     position: absolute;
+     top: 50%;
+     left: 15%;
+     transform: translate(0, -50%);
+ }
+
+
+ .banner-main .banner-iteam .bannertext span {
+     color: #2e2d25;
+     font-size: 52px;
+     font-weight: 600;
+ }
+
+ .banner-main .banner-iteam .bannertext b {
+     font-size: 44px;
+     font-weight: 400;
+     color: #2e2d25;
+     text-transform: uppercase;
+ }
+
+ .banner-main .banner-iteam .bannertext strong {
+     font-size: 52px;
+     font-weight: 500;
+     text-transform: uppercase;
+ }
+
+ .banner-main .banner-iteam .bannertext .desc {
+     color: #2e2d25;
+     font-size: 42px;
+     font-weight: 400;
+     text-transform: capitalize;
+ }
+
+ .banner-main .banner-iteam .bannertext .actionprimary {
+     padding: 13px 20px;
+     min-width: 160px;
+     background: #9F2348;
+     border-color: #9F2348;
+     display: inline-block;
+     text-decoration: none;
+     border-radius: 3px;
+     text-transform: uppercase;
+     text-align: center;
+     color: #fff;
+ }
+
+ .banner-main .banner-iteam .bannertext .actionprimary:hover {
+     background: #353535;
+ }
+
+ /* block 1  */
+
+
+ .block1-main {
+     display: block;
+     padding: 35px 0;
+ }
+
+ .container {
+     width: 1200px;
+     padding-left: 15px;
+     padding-right: 15px;
+     margin: 0 auto;
+     box-sizing: border-box;
+ }
+
+ .block1-main .maininner {
+     display: flex;
+     margin-left: -15px;
+     margin-right: -15px;
+ }
+
+ .block1-main .maininner .iteam {
+     display: block;
+     padding-left: 15px;
+     padding-right: 15px;
+     width: 25%;
+     box-sizing: border-box;
+ }
+
+ .block1-main .maininner .iteam .iteaminner {
+     display: block;
+     position: relative;
+ }
+
+ .block1-main .iteam img {
+     display: block;
+     width: 100%;
+     height: auto;
+     position: relative;
+ }
+
+ .block1-main .maininner .iteam .iteaminner .text {
+     position: absolute;
+     top: 50%;
+     left: 6%;
+     color: #353535;
+     font-weight: 600;
+     transform: translate(0, -50%);
+     line-height: 1.3;
+
+ }
+
+ .block1-main .maininner .iteam .iteaminner .text span {
+     display: block;
+     font-size: 20px;
+     margin-bottom: 15px;
+ }
+
+
+ .block1-main .iteam .text .actionprimary {
+     display: inline-block;
+     text-decoration: none;
+     border-radius: 3px;
+     background: #9F2348;
+     border-color: #9F2348;
+     text-transform: uppercase;
+     text-align: center;
+     padding: 9px 20px;
+     font-weight: 400;
+     box-sizing: border-box;
+     vertical-align: middle;
+     color: #fff;
+     font-family: 'Jost', sans-serif;
+ }
+
+ .block1-main .iteam .text .actionprimary:hover {
+     background: #353535;
+ }
+
+
+ /* block 2 */
+
+
+ .block2-main {
+     display: block;
+     padding: 35px 0;
+     ;
+ }
+
+ .container {
+     width: 100%;
+     box-sizing: border-box;
+     max-width: 1200px;
+     padding-left: 15px;
+     padding-right: 15px;
+ }
+
+ .block2-main .maininner {
+     margin-left: -15px;
+     margin-right: -15px;
+     font-size: 0;
+     display: flex;
+ }
+
+ .block2-main .maininner .iteam {
+     padding-left: 15px;
+     padding-right: 15px;
+     display: inline-block;
+     vertical-align: top;
+     width: 50%;
+     box-sizing: border-box;
+     font-size: 14px;
+ }
+
+ .block2-main .maininner .iteam .iteaminner {
+     display: block;
+     position: relative;
+ }
+
+ .block2-main .iteam .img {
+     width: 100%;
+     height: auto;
+     display: block;
+ }
+
+ .block2-main .iteam .text {
+     position: absolute;
+     top: 26%;
+     left: 9%;
+     color: #353535;
+     font-weight: 400;
+ }
+
+ .block2-main .iteam .text p {
+     font-size: 18px;
+     margin-bottom: 18px;
+ }
+
+ .block2-main .iteam .text p strong {
+     color: #9F2348;
+     font-size: 30px;
+     font-weight: 600;
+ }
+
+ .block2-main .iteam .text .actionprimary {
+     background: #9F2348;
+     border-color: #9F2348;
+     display: inline-block;
+     text-decoration: none;
+     border-radius: 3px;
+     font-family: 'Jost', 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+     text-transform: uppercase;
+     text-align: center;
+     color: #fff;
+     font-weight: 400;
+     padding: 5px 25px;
+     font-size: 1.5rem;
+     box-sizing: border-box;
+ }
+
+ .block2-main .iteam .text .actionprimary:hover {
+     background: #353535;
+ }
+
+ /* featured collection  */
+
+ .collectinmain {
+     display: block;
+     margin-bottom: 35px;
+ }
+
+ .collectinmain .title span {
+     display: block;
+     position: relative;
+     text-align: center;
+     margin-bottom: 50px;
+     color: black;
+     font-size: 40px;
+     font-weight: 400;
+     text-transform: capitalize;
+     padding-top: 35px;
+ }
+
+ .collectinmain .title i {
+     color: #9f2348;
+ }
+ .collectinmain .title span::before {
+     background-image: linear-gradient(to right, #babdc2, #9F2348);
+     position: absolute;
+     content: "";
+     top: 67%;
+     height: 1px;
+     width: 200px;
+     display: block;
+     left: 200px;
+ }
+ .collectinmain .title span::after {
+     background-image: linear-gradient(to right, #babdc2, #9F2348);
+     margin-right: 20px;
+     background-color: #babdc2;
+     position: absolute;
+     content: "";
+     top: 67%;
+     height: 1px;
+     width: 200px;
+     display: block;
+     left: 765px;
+ }
+
+ .contentmain {
+     display: block;
+ }
+
+ .contentmain .maininner {
+     display: flex;
+ }
+
+ .contentmain .maininner .iteam {
+     display: block;
+     width: 20%;
+     padding: 0 15px;
+
+     box-sizing: border-box;
+ }
+
+ .contentmain .img {
+     display: block;
+     position: relative;
+     overflow: hidden;
+
+ }
+
+ .collectinmain .contentmain .maininner .iteam .iteaminner img {
+     width: 100%;
+     display: block;
+ }
+
+ .collectinmain .contentmain .maininner .iteam .iteaminner .text>a {
+     padding: 9px 13px;
+     font-size: 14px;
+     font-weight: 500;
+     background: #9F2348;
+     border-color: #9F2348;
+     display: inline-block;
+     text-decoration: none;
+     border-radius: 3px;
+     font-family: 'Jost', 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+     text-transform: uppercase;
+     text-align: center;
+     color: #fff;
+     margin: 7px auto;
+ }
+
+ .hoverdiv {
+     top: 0;
+     left: 0;
+     right: 0;
+     bottom: 0;
+     width: 100%;
+     height: 100%;
+     background-color: rgb(0, 0, 0, 0.4);
+     position: absolute;
+     transition: all 0.001s ease;
+     display: none;
+
+
+ }
+
+ .iteaminner:hover .hoverdiv {
+     display: block;
+
+ }
+
+ .collectinmain .contentmain .maininner .iteam .iteaminner .text>a:hover {
+     background-color: #000;
+ }
+
+
+ /* block3 */
+
+ .block3main {
+     display: block;
+     padding: 35px 0;
+ }
+
+ .container {
+     width: 1200px;
+     padding-left: 15px;
+     padding-right: 15px;
+     margin: 0 auto;
+     box-sizing: border-box;
+ }
+
+ .block3main .maininner {
+     display: flex;
+     margin-left: -15px;
+     margin-right: -15px;
+ }
+
+ .block3main .maininner .iteam {
+     display: block;
+     padding-left: 15px;
+     padding-right: 15px;
+     width: 33.33%;
+     box-sizing: border-box;
+ }
+
+ .block3main .maininner .iteam .iteaminner {
+     display: block;
+     position: relative;
+ }
+
+ .block3main .iteam img {
+     display: block;
+     width: 100%;
+     height: auto;
+     position: relative;
+ }
+
+ .block3main .iteam .text {
+     position: absolute;
+     top: 6%;
+     left: 7%;
+     color: #353535;
+     font-weight: 400;
+ }
+
+ .block3main .iteam .text p {
+     font-size: 30px;
+     line-height: 1.4;
+     margin-bottom: 28px
+ }
+
+ .block3main .iteam .text strong {
+     font-weight: 700
+ }
+
+ .block3main .iteam .text span {
+     font-size: 18px;
+ }
+
+
+ /* new products  */
+
+ .productmain {
+     display: block;
+ }
+
+ .productmain .title {
+     display: block;
+     position: relative;
+     text-align: center;
+     margin-bottom: 50px;
+     font-size: 40px;
+     font-weight: 400;
+     text-transform: capitalize;
+     color: #051829;
+ }
+
+ .productmain .title i {
+     color: #9f2348;
+ }
+
+ .productmain .title::before {
+     background-image: linear-gradient(to right, #babdc2, #9F2348);
+     right: 60%;
+     margin-right: 20px;
+     background-color: #babdc2;
+     position: absolute;
+     content: "";
+     top: 50%;
+     height: 1px;
+     width: 200px;
+     display: block;
+ }
+
+ .productmain .title::after {
+     background-image: linear-gradient(to right, #babdc2, #9F2348);
+     left: 60%;
+     margin-left: 20px;
+     background-color: #babdc2;
+     position: absolute;
+     content: "";
+     top: 50%;
+     height: 1px;
+     width: 200px;
+     display: block;
+ }
+
+ .productmain .maininner {
+     display: flex;
+     margin-left: -15px;
+     margin-right: -15px;
+ }
+
+ .productmain .maininner .iteam {
+     display: block;
+     padding-left: 15px;
+     padding-right: 15px;
+     width: 20%;
+     box-sizing: border-box;
+ }
+
+ .productmain .maininner .iteam .iteaminner {
+     display: block;
+ }
+
+ .productmain .maininner .iteam .iteaminner .img {
+     display: block;
+     position: relative;
+ }
+
+ .productmain .maininner .iteam .iteaminner img {
+     width: 100%;
+     display: block;
+ }
+
+
+
+ .productmain .maininner .iteam .iteaminner .text span {
+     color: #333333;
+     display: block;
+ }
+
+ .productmain .maininner .iteam .iteaminner .text strong {
+     display: block;
+     color: #000000;
+     font-size: 18px;
+     font-weight: 600;
+ }
+
+ .productmain .maininner .iteam .iteaminner .text a {
+     font-size: 14px;
+     background-color: #9f2348;
+     color: white;
+     text-transform: uppercase;
+     text-align: center;
+     padding: 9px 13px;
+     display: inline-block;
+     margin: 0 auto;
+ }
+
+ .productmain .maininner .iteam .iteaminner .text a:hover {
+     background-color: #000;
+ }
+
+
+ /* blog */
+
+
+
+ .blog-main {
+     display: block;
+     padding: 35px 0;
+ }
+
+ .blog-main .blog-title {
+     display: block;
+     text-align: center;
+     font-size: 42px;
+     position: relative;
+     margin-bottom: 50px;
+     color: #051829;
+     font-weight: 400;
+ }
+
+ .blog-main .blog-title span i {
+     color: #9F2348;
+ }
+
+
+ .blog-main .blog-title span::before {
+     display: block;
+     background-image: linear-gradient(to right, #babdc2, #9F2348);
+     background-color: #babdc2;
+     position: absolute;
+     content: "";
+     top: 50%;
+     height: 1px;
+     width: 200px;
+     left: 261px;
+ }
+
+ .blog-main .blog-title span::after {
+     display: block;
+     background-image: linear-gradient(to right, #babdc2, #9F2348);
+     background-color: #babdc2;
+     position: absolute;
+     content: "";
+     top: 50%;
+     height: 1px;
+     width: 200px;
+     left: 714px;
+ }
+
+ .blog-main .blog-maininner {
+     display: flex;
+     margin-left: -15px;
+     margin-right: -15px;
+ }
+
+ .blog-main .blog-maininner .blog-iteam {
+     display: block;
+     padding-left: 15px;
+     padding-right: 15px;
+     width: 33.33%;
+     box-sizing: border-box;
+ }
+
+ .blog-main .blog-maininner .blog-iteam .blog-iteaminner {
+     display: block;
+
+ }
+
+
+ .blog-main .blog-maininner .blog-iteam .blog-iteaminner img {
+     width: 100%;
+     display: block;
+ }
+
+ .blog-main .blog-maininner .blog-iteam .blog-iteaminner .text {
+     text-align: center;
+     display: block;
+     padding: 25px 10px 0;
+ }
+
+ .blog-main .blog-maininner .blog-iteam .blog-iteaminner .text .main strong {
+     display: block;
+     margin-bottom: 12px;
+ }
+
+ .blog-main .blog-maininner .blog-iteam .blog-iteaminner .text strong {
+     color: #333;
+     font-size: 16px;
+     text-align: center;
+     font-weight: 600;
+     line-height: 1.5;
+ }
+
+
+
+
+
+ .blog-main .blog-maininner .blog-iteam .blog-iteaminner .text span {
+     display: block;
+     font-size: 14px;
+     font-weight: 500;
+     color: #555;
+     margin-bottom: 17px;
+
+ }
+
+ .blog-main .blog-maininner .blog-iteam .blog-iteaminner .text a {
+     font-size: 14px;
+     background-color: #9f2348;
+     color: white;
+     text-transform: uppercase;
+     text-align: center;
+     padding: 3px 20px 5px;
+     display: inline-block;
+     border-radius: 3px;
+ }
+
+ .blog-main .blog-maininner .blog-iteam .blog-iteaminner .text a:hover {
+     background-color: #000;
+ }
+
+ /* shop by brand */
+
+ .brand-main {
+     display: block;
+ }
+ .brand-main .brand-title {
+     display: block;
+     position: relative;
+     text-align: center;
+     margin-bottom: 50px;
+     color: #051829;
+     font-size: 40px;
+     font-weight: 400;
+     text-transform: capitalize;
+ }
+ .brand-main .brand-title span {
+     position: relative;
+ }
+
+ .brand-main .brand-title span::before {
+     background-image: linear-gradient(to right, #babdc2, #9F2348);
+     right: 100%;
+     position: absolute;
+     margin-right: 20px;
+     background-color: #babdc2;
+     content: "";
+     top: 50%;
+     height: 1px;
+     width: 200px;
+     display: block;
+ }
+
+ .brand-main .brand-title span::after {
+     background-image: linear-gradient(to right, #babdc2, #9F2348);
+     left: 100%;
+     margin-left: 20px;
+     background-color: #babdc2;
+     position: absolute;
+     content: "";
+     top: 50%;
+     height: 1px;
+     width: 200px;
+     display: block;
+ }
+
+ .brand-main .brand-title i {
+     color: #9f2348;
+ }
+
+ .brand-main .brand-maininner {
+     display: flex;
+     margin-left: -15px;
+     margin-right: -15px;
+ }
+
+ .brand-main .brand-maininner .brand-iteam {
+     display: block;
+     padding-left: 15px;
+     padding-right: 15px;
+     width: 20%;
+     box-sizing: border-box;
+ }
+
+ .brand-main .brand-maininner .brand-iteam .brand-iteaminner {
+     display: block;
+ }
+
+ .brand-main .brand-maininner .brand-iteam .brand-iteaminner img {
+     display: block;
+     width: 100%;
+     height: auto;
+ }
+
+ /* block4  */
+
+ .block4-main {
+     display: block;
+     padding: 35px 0;
+
+ }
+
+ .block4-main .block4-mainnner {
+     margin-left: -15px;
+     margin-right: -15px;
+     display: flex;
+ }
+
+ .block4-main .block4-mainnner .block4-iteam {
+     display: block;
+     padding-left: 15px;
+     padding-right: 15px;
+     width: 33.33%;
+     box-sizing: border-box;
+ }
+
+ .block4-main .block4-mainnner .block4-iteam .block4-iteaminner {
+     display: block;
+     background-color: #e8c8d2;
+     position: relative;
+     padding: 30px;
+     box-sizing: border-box;
+ }
+
+ .block4-main .block4-mainnner .block4-iteam .block4-iteaminner .block4-text span {
+     background-color: #9F2348;
+     color: #fff;
+     text-transform: capitalize;
+     border-radius: 3px;
+     padding: 2px 5px;
+     font-size: 13px;
+     font-weight: 500;
+     vertical-align: top;
+     margin-bottom: 5px;
+     line-height: 20px;
+     display: inline-block;
+ }
+
+ .block4-main .block4-mainnner .block4-iteam .block4-iteaminner .block4-text strong {
+     font-weight: 600;
+     font-size: 22px;
+     display: block
+ }
+
+ .block4-main .block4-mainnner .block4-iteam .block4-iteaminner .block4-text p {
+     font-size: 13px;
+     margin-bottom: 9px;
+ }
+
+ .block4-main .block4-mainnner .block4-iteam .block4-iteaminner .block4-icon {
+     display: block;
+     position: absolute;
+     right: 20px;
+     bottom: 20px;
+ }
+
+ .block4-main .block4-mainnner .block4-iteam .block4-iteaminner .block4-icon img {
+     display: block;
+     width: 100%;
+     height: auto;
+ }
+
+ .block4-main .block4-mainnner .block4-iteam .block4-iteaminner .block4-text a {
+     color: #ffffff;
+     font-size: 14px;
+     font-weight: 500;
+     line-height: 24px;
+     text-transform: capitalize;
+     background: #353535;
+     padding: 3px 7px;
+     border-radius: 3px;
+     display: inline-block;
+     vertical-align: top;
+
+ }
+
+
+
+
+
+
+
+
+
+
+ /* fotter   */
+ ul {
+     list-style: none;
+ }
+
+ a {
+     text-decoration: none;
+ }
+
+ .footer-main {
+     display: block;
+     background-color: #f7f8fc;
+     padding: 40px;
+
+ }
+
+ .footer-main .footer-maininner {
+     display: flex;
+     margin-right: -15px;
+     margin-left: -15px;
+
+ }
+
+ .footer-title {
+
+     padding-bottom: 40px;
+     padding-top: 0;
+
+ }
+
+ input {
+     margin-right: 0;
+     padding: 0 15px;
+     min-width: 300px;
+     height: 40px;
+     outline: none;
+ }
+
+ strong {
+     color: #353535;
+     font-size: 22px;
+     font-weight: 600;
+ }
+
+ .footeraction {
+     color: #ffffff;
+     font-size: 14px;
+     font-weight: 500;
+     background-color: #9f2348;
+     padding: 7px 45px;
+     margin: 10px;
+     border-radius: 3px;
+     transition: all 2s ease;
+ }
+
+
+
+ .fa-solid.fa-message {
+     content: "\f0e0";
+     font-family: FontAwesome;
+     font-size: 22px;
+     font-weight: 500;
+     margin-right: 20px;
+ }
+
+ .footer-main .footer-maininner .footer-iteam {
+     padding-left: 15px;
+     padding-right: 15px;
+     width: 25%;
+     display: block;
+     box-sizing: border-box;
+ }
+
+ .footer-main .footer-maininner .footer-iteam .footer-iteaminner {
+     display: block;
+
+ }
+
+ .footer-main .footer-maininner .footer-iteam .footer-iteaminner p {
+     color: #000;
+     text-transform: uppercase;
+     font-size: 16px;
+     font-weight: 600;
+     display: block;
+     margin-bottom: 30px;
+     margin-top: 0;
+ }
+
+ .footer-main .footer-maininner .footer-iteam:first-child ul li {
+     font-weight: 600;
+     font-size: 15px;
+     display: block;
+     margin-bottom: 4px;
+     color: #333;
+ }
+
+ .footer-main .footer-maininner .footer-iteam:first-child ul li span {
+     color: #555;
+     font-weight: 500;
+     display: block;
+     font-size: 15px;
+ }
+
+ .footer-main .footer-maininner .footer-iteam .footer-iteaminner ul {
+     padding: 0;
+     margin: 0;
+ }
+
+ .footer-main .footer-maininner .footer-iteam .footer-iteaminner ul li {
+     display: block;
+     margin-bottom: 9px;
+     margin-top: 0;
+ }
+
+
+ .footer-main .footer-maininner .footer-iteam .footer-iteaminner ul li a {
+     color: #555555;
+     font-weight: 500;
+     display: block;
+     font-size: 15px;
+     transition: all 0.2s ease;
+ }
+
+ .footer-main .footer-maininner .footer-iteam .footer-iteaminner ul li a:hover {
+     padding-left: 15px;
+     color: #9f2348;
+ }
+
+ .footeraction:hover {
+     background-color: black;
+ }
+
+
+
+
+ /* media query  */
+ @media(max-width:640px) {
+     .banner-main .banner-iteam .bannertext span {
+
+         font-size: 15px;
+     }
+
+     .banner-main .banner-iteam .bannertext b {
+         font-size: 15px;
+
+     }
+
+     .banner-main .banner-iteam .bannertext strong {
+         font-size: 15px;
+
+     }
+
+     .banner-main .banner-iteam .bannertext .desc {
+
+         font-size: 15px;
+
+     }
+
+     .banner-main .banner-iteam .bannertext .actionprimary {
+         padding: 7px 2px;
+
+     }
+
+     .block1-main {
+         padding: 20px 0;
+     }
+
+     .block1-main .maininner {
+
+         flex-wrap: wrap;
+     }
+
+     .container {
+         width: 640px;
+
+     }
+
+     .block1-main .maininner .iteam {
+
+         width: 33.33%;
+         padding-bottom: 10px;
+     }
+
+     .block1-main .maininner .iteam .iteaminner .text span {
+         margin-bottom: -10px;
+     }
+
+     .block1-main .iteam .text .actionprimary {
+         padding: 8px 17px;
+         font-size: 12px;
+     }
+
+     .block2-main {
+         padding: 20px 0;
+     }
+
+     .block2-main .maininner {
+
+         flex-wrap: wrap;
+     }
+
+     .block2-main .maininner .iteam {
+
+         width: 100%;
+         margin-bottom: 10px;
+
+     }
+
+     img {
+         width: 100%;
+     }
+
+     .collectinmain .title span {
+
+         margin-bottom: 25px;
+
+         font-size: 30px;
+
+         padding-top: 1px;
+     }
+
+     .collectinmain .title span::before {
+
+         width: 130px;
+         top: 50%;
+         left: 440px;
+     }
+
+     .collectinmain .title span::after {
+
+         top: 50%;
+
+         width: 130px;
+
+         left: 38px;
+     }
+
+     .contentmain .maininner {
+
+         flex-wrap: wrap;
+     }
+
+     .contentmain .maininner .iteam {
+         width: 33.33%;
+         padding: 10px 15px;
+     }
+
+     .collectinmain .contentmain .maininner .iteam .iteaminner img {
+         width: 100%;
+     }
+
+     .hoverdiv {
+         width: 100%;
+     }
+
+     .block3main {
+
+         padding: 1px 0;
+     }
+
+     .block3main .maininner {
+
+         flex-wrap: wrap;
+     }
+
+     .block3main .maininner .iteam {
+         width: 50%;
+         padding-bottom: 20px;
+     }
+
+     .block3main .iteam .text p {
+         font-size: 25px;
+     }
+
+     .productmain .title {
+
+         margin-bottom: 25px;
+         font-size: 30px;
+
+
+
+     }
+
+     .productmain .title::before {
+         right: 63%;
+         top: 50%;
+         width: 130px;
+     }
+
+     .productmain .title::after {
+         left: 63%;
+         top: 50%;
+         width: 130px;
+     }
+
+     .productmain .maininner {
+         flex-wrap: wrap;
+     }
+
+     .productmain .maininner .iteam {
+         width: 33.33%;
+     }
+
+     .productmain .maininner .iteam .iteaminner .text strong {
+
+         margin-top: -20px;
+     }
+
+     .productmain .maininner .iteam .iteaminner .text a {
+
+         margin-bottom: 15px;
+     }
+
+     .blog-main {
+         padding: 5px 0;
+     }
+
+     .blog-main .blog-title {
+         margin-bottom: 15px;
+     }
+
+     .blog-main .blog-title span::before {
+         width: 130px;
+         left: 64px;
+     }
+
+     .blog-main .blog-title span::after {
+         top: 49%;
+         width: 130px;
+         left: 423px;
+     }
+
+     .blog-main .blog-maininner {
+         flex-wrap: wrap;
+     }
+
+     .blog-main .blog-maininner .blog-iteam {
+         width: 50%;
+     }
+
+     .blog-main .blog-maininner .blog-iteam .blog-iteaminner .text a {
+         margin-bottom: 20px;
+     }
+
+     .brand-main .brand-title {
+         margin-bottom: 20px;
+     }
+
+     .brand-main .brand-title span::before {
+         right: 100%;
+         width: 130px;
+     }
+
+     .brand-main .brand-title span::after {
+         width: 130px;
+     }
+
+     .block4-main .block4-mainnner .block4-iteam .block4-iteaminner {
+         padding: 32px;
+     }
+
+     .block4-main .block4-mainnner .block4-iteam .block4-iteaminner .block4-text a {
+         position: absolute;
+         right: 92px;
+         bottom: 10px;
+     }
+
+     .footer-main .footer-maininner .footer-iteam {
+         width: 100%
+     }
+
+     .footer-main .footer-maininner {
+         flex-wrap: wrap;
+     }
+
+     .footer-main .footer-maininner .footer-iteam .footer-iteaminner p {
+         margin-bottom: 25px;
+     }
+
+     .footer-main .footer-maininner .footer-iteam .footer-iteaminner ul li {
+         margin-bottom: 4px;
+     }
+
+     .footer-main .footer-maininner .footer-iteam .footer-iteaminner ul li a:hover {
+         padding-left: 8px;
+     }
+
+     input {
+         min-width: 400px;
+         margin-top: 10px;
+     }
+
+ }
+
+
+
+ /* media QUery 440px */
+
+ @media(max-width:440px) {
+     .banner-main .banner-iteam .bannertext .desc {
+         font-size: 14px;
+     }
+
+     .banner-main .banner-iteam .bannertext strong {
+         font-size: 14px;
+     }
+
+     .banner-main .banner-iteam .bannertext b {
+         font-size: 14px;
+     }
+
+     .banner-main .banner-iteam .bannertext span {
+         font-size: 14px;
+     }
+
+     .banner-main .banner-iteam .bannertext .actionprimary {
+         padding: 4px 8px;
+     }
+
+     .banner-main .banner-iteam .bannertext .actionprimary {
+         padding: 4px 8px;
+         margin-top: -7px;
+         min-width: 95px;
+     }
+
+     .container {
+         width: 100%;
+     }
+
+     .block1-main .maininner .iteam {
+         width: 50%;
+         padding-left: 10px;
+         padding-right: 10px;
+
+     }
+
+     .block1-main .iteam img {
+
+         width: 100%;
+
+     }
+
+     .block1-main {
+         padding: 15px 0;
+     }
+
+     .block2-main .iteam .text p strong {
+         font-size: 20px;
+     }
+
+     .block2-main .iteam .text .actionprimary {
+         padding: 6px 10px;
+         font-size: 13px;
+     }
+
+     .container {
+         padding-left: 15px;
+         padding-right: 15px;
+     }
+
+     .collectinmain .title span {
+         margin-bottom: 20px;
+         font-size: 24px;
+     }
+
+     .collectinmain .title span::after {
+         display: none;
+     }
+
+     .contentmain .maininner .iteam {
+         width: 50%;
+         padding: 0px 10px;
+     }
+
+     .block3main .maininner .iteam {
+         width: 100%;
+     }
+
+     .block3main .iteam .text {
+         top: 50%;
+         left: 9%;
+         transform: translate(0, -50%);
+     }
+
+     .block3main .iteam .text p {
+         font-size: 18px;
+         margin-bottom: 61px;
+     }
+
+
+
+     .productmain .title::before {
+         display: none;
+     }
+
+     .productmain .title::after {
+         display: none;
+     }
+
+     .productmain .title {
+         font-size: 24px;
+         margin-bottom: 20px;
+     }
+
+     .block3main .maininner .iteam {
+         padding-bottom: 20px;
+     }
+
+     .productmain .maininner .iteam {
+         width: 50%;
+         padding: 0 10px;
+     }
+
+     .blog-main .blog-title span::before {
+         display: none;
+     }
+
+     .blog-main .blog-title span::after {
+         display: none;
+     }
+
+     .blog-main .blog-title {
+         font-size: 24px;
+     }
+
+     .blog-main .blog-maininner {
+         flex-wrap: wrap;
+     }
+
+     .blog-main .blog-maininner .blog-iteam {
+         width: 100%;
+     }
+
+     .blog-main .blog-maininner .blog-iteam .blog-iteaminner .text {
+         padding: 18px 10px 0;
+     }
+
+     .blog-main .blog-maininner .blog-iteam .blog-iteaminner .text .main strong {
+         display: block;
+         margin-bottom: 8px;
+     }
+
+     .blog-main .blog-maininner .blog-iteam .blog-iteaminner .text span {
+         font-size: 13px;
+         margin-bottom: 8px;
+     }
+
+     .brand-main .brand-title {
+         margin-bottom: 20px;
+     }
+
+     .brand-main .brand-title span::before {
+         display: none;
+     }
+
+     .brand-main .brand-title span::after {
+         display: none;
+     }
+
+     .brand-main .brand-title {
+         font-size: 24px;
+     }
+
+     .brand-main .brand-maininner {
+         flex-wrap: wrap;
+     }
+
+     .brand-main .brand-maininner .brand-iteam {
+         width: 50%;
+     }
+
+     .block4-main {
+         padding: 15px 0;
+     }
+
+     .block4-main .block4-mainnner {
+         flex-wrap: wrap;
+     }
+
+     .block4-main .block4-mainnner .block4-iteam {
+         width: 100%;
+     }
+
+     .block4-main .block4-mainnner .block4-iteam .block4-iteaminner {
+         padding: 15px;
+         margin-bottom: 15px;
+     }
+
+     .block4-main .block4-mainnner .block4-iteam .block4-iteaminner .block4-text strong {
+         font-size: 18px;
+     }
+
+     .block4-main .block4-mainnner .block4-iteam .block4-iteaminner .block4-text a {
+         padding: 3px 15px;
+         right: 166px;
+         bottom: 7px;
+     }
+
+
+
+
+
+
+
+
+
+
+
+ }
